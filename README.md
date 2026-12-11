@@ -114,7 +114,7 @@ Download or clone the project, then open a terminal and change into the project
 folder:
 
 ```shell
-cd DataScout410
+cd data_scout
 ```
 
 The examples below use `python`. On systems where Python 3 is named `python3`,
